@@ -1,0 +1,412 @@
+{
+  "reviewed": "2026-12-18",
+  "featured": "burke-gaffney",
+  "sites": [
+    {
+      "id": "burke-gaffney",
+      "name": "Burke-Gaffney Observatory",
+      "city": "Halifax",
+      "province": "NS",
+      "lat": 44.63,
+      "lon": -63.58,
+      "operator": "Saint Mary’s University",
+      "types": [
+        "observe",
+        "tour"
+      ],
+      "cost": "free",
+      "booking": "book",
+      "about": "A rooftop open house with a 60 cm telescope. Plan for about 90 minutes and two flights of stairs after the elevator.",
+      "plan": "Reserve online. For weekend tours, staff choose the clearest evening from Friday to Sunday. In overcast weather they may switch to an indoor program on Sunday.",
+      "source": "https://observatory.smu.ca/bgo-visit/public-open-houses",
+      "mpc": "851",
+      "extra": "https://www.smu.ca/astronomy-physics/burke-gaffney-observatory.html"
+    },
+    {
+      "id": "trottier",
+      "name": "Trottier Observatory",
+      "city": "Burnaby",
+      "province": "BC",
+      "lat": 49.28,
+      "lon": -122.92,
+      "operator": "Simon Fraser University",
+      "types": [
+        "observe",
+        "online"
+      ],
+      "cost": "free",
+      "booking": "check",
+      "about": "Starry Nights brings all ages to the Burnaby campus for public viewing on clear Fridays. Space inside the dome is limited.",
+      "plan": "The last Friday of each month is online only. For other Fridays, check SFU’s afternoon weather update before heading up the mountain.",
+      "source": "https://www.sfu.ca/science/community/trottier-observatory---courtyard/starry-nights.html",
+      "aliases": "SFU Vancouver"
+    },
+    {
+      "id": "dunlap",
+      "name": "David Dunlap Observatory",
+      "city": "Richmond Hill",
+      "province": "ON",
+      "lat": 43.86,
+      "lon": -79.42,
+      "operator": "City of Richmond Hill",
+      "types": [
+        "observe",
+        "tour"
+      ],
+      "cost": "check",
+      "booking": "book",
+      "about": "Choose a tour or astronomy program. Selected sessions include a look through the 74-inch telescope when skies allow.",
+      "plan": "Review the event’s age rules, fees and registration window. A ticket for a general activity may not include telescope viewing.",
+      "source": "https://www.richmondhill.ca/parks-recreation-culture/attractions/observatory/observatory-programs-and-tours/",
+      "mpc": "779",
+      "aliases": "GTA Toronto"
+    },
+    {
+      "id": "southam",
+      "name": "Gordon MacMillan Southam Observatory",
+      "city": "Vancouver",
+      "province": "BC",
+      "lat": 49.28,
+      "lon": -123.14,
+      "operator": "H.R. MacMillan Space Centre",
+      "types": [
+        "observe",
+        "tour"
+      ],
+      "cost": "donation",
+      "booking": "drop",
+      "about": "Visit the dome next to the Space Centre. Staff use a half-metre telescope to show what’s visible over the city.",
+      "plan": "Check the evening schedule and weather. The observatory tour accepts donations and needs no ticket. Other Space Centre activities have separate admission.",
+      "source": "https://www.spacecentre.ca/shows-exhibits/"
+    },
+    {
+      "id": "dominion",
+      "name": "Dominion Astrophysical Observatory",
+      "city": "Saanich",
+      "province": "BC",
+      "lat": 48.52,
+      "lon": -123.42,
+      "operator": "Centre of the Universe",
+      "types": [
+        "tour"
+      ],
+      "cost": "paid",
+      "booking": "check",
+      "about": "The visitor centre offers tours on Observatory Hill near Victoria. Look for special events such as star parties on its calendar.",
+      "plan": "Check seasonal hours and last tour times. Special events have their own tickets and prices.",
+      "source": "https://www.centreoftheuniverse.org/visit-us",
+      "aliases": "Victoria"
+    },
+    {
+      "id": "radio",
+      "name": "Dominion Radio Astrophysical Observatory",
+      "city": "Kaleden",
+      "province": "BC",
+      "lat": 49.32,
+      "lon": -119.62,
+      "operator": "National Research Council Canada",
+      "types": [
+        "tour"
+      ],
+      "cost": "free",
+      "booking": "drop",
+      "about": "Explore a radio astronomy research site near Penticton. The NRC’s December 2026 notice says the tour season is closed until April 2027.",
+      "plan": "Confirm reopening and check for heat or air quality cancellations. During tour season, public tours are first come, first served. The NRC requires all electronics switched off on site.",
+      "source": "https://www.nrc.canada.ca/en/research-development/nrc-facilities/visitor-tours",
+      "aliases": "DRAO Penticton"
+    },
+    {
+      "id": "anarchist",
+      "name": "Anarchist Mountain Observatory",
+      "city": "Near Osoyoos",
+      "province": "BC",
+      "lat": 49.03,
+      "lon": -119.46,
+      "operator": "Anarchist Mountain Observatory",
+      "types": [
+        "research"
+      ],
+      "cost": "none",
+      "booking": "none",
+      "about": "The privately operated research telescope takes digital images. The operator explicitly rules out public visits.",
+      "plan": "This is a private home. Only the nearby town is shown. See the research page online.",
+      "source": "https://sehgal.net/?page_id=2"
+    },
+    {
+      "id": "rothney",
+      "name": "Rothney Astrophysical Observatory",
+      "city": "Priddis",
+      "province": "AB",
+      "lat": 50.87,
+      "lon": -114.29,
+      "operator": "University of Calgary",
+      "types": [
+        "observe",
+        "tour"
+      ],
+      "cost": "paid",
+      "booking": "book",
+      "about": "Space Nights include research telescope tours. Clear skies can also bring indoor and outdoor telescopes into use.",
+      "plan": "Buy a timed ticket before travelling. The working facility admits visitors only during scheduled programs. No tickets at the door.",
+      "source": "https://science.ucalgary.ca/rothney-observatory/public-events",
+      "mpc": "661",
+      "aliases": "RAO Calgary"
+    },
+    {
+      "id": "alberta",
+      "name": "Department of Physics Astronomical Observatory",
+      "city": "Edmonton",
+      "province": "AB",
+      "lat": 53.53,
+      "lon": -113.53,
+      "operator": "University of Alberta",
+      "types": [
+        "observe"
+      ],
+      "cost": "free",
+      "booking": "drop",
+      "about": "The university lists free daytime and evening sessions in the Centennial Centre for Interdisciplinary Science.",
+      "plan": "Term dates matter. Check the latest public hours before you go. The fall 2026 session has ended. Look for room 5-240 on the fifth floor.",
+      "source": "https://www.ualberta.ca/en/physics/outreach/department-of-physics-astronomical-observatory/index.html"
+    },
+    {
+      "id": "saskatchewan",
+      "name": "University of Saskatchewan Observatory",
+      "city": "Saskatoon",
+      "province": "SK",
+      "lat": 52.13,
+      "lon": -106.63,
+      "operator": "University of Saskatchewan",
+      "types": [
+        "observe"
+      ],
+      "cost": "free",
+      "booking": "drop",
+      "about": "Public evenings usually fall on the first and third Saturdays of the month. Look through a refractor or visit the small museum.",
+      "plan": "Confirm seasonal hours on the open house schedule. Staff can offer a slide show when it’s cloudy.",
+      "source": "https://artsandscience.usask.ca/physics/community/observatory.php",
+      "aliases": "USask"
+    },
+    {
+      "id": "glenlea",
+      "name": "Glenlea Observatory",
+      "city": "Glenlea",
+      "province": "MB",
+      "lat": 49.64,
+      "lon": -97.15,
+      "operator": "RASC Winnipeg Centre",
+      "types": [
+        "members"
+      ],
+      "cost": "none",
+      "booking": "none",
+      "about": "The Winnipeg Centre maintains a members’ observing site at the University of Manitoba’s Glenlea Research Station.",
+      "plan": "Dome use requires training and at least a year of membership in good standing. Check the club’s rules before planning a visit.",
+      "source": "https://winnipeg.rasc.ca/glenlea-observatory/",
+      "aliases": "Winnipeg"
+    },
+    {
+      "id": "dome-home",
+      "name": "Dome@Home",
+      "city": "Winnipeg",
+      "province": "MB",
+      "lat": 49.9,
+      "lon": -97.14,
+      "operator": "Manitoba Museum Planetarium",
+      "types": [
+        "online"
+      ],
+      "cost": "free",
+      "booking": "check",
+      "about": "An online alternative from a planetarium. The museum offers a monthly livestream about the sky and upcoming events.",
+      "plan": "Check the listing for the next broadcast and viewing links. This entry covers the stream only.",
+      "source": "https://manitobamuseum.ca/planetarium/"
+    },
+    {
+      "id": "carswell",
+      "name": "Allan I. Carswell Observatory",
+      "city": "Toronto",
+      "province": "ON",
+      "lat": 43.77,
+      "lon": -79.51,
+      "operator": "York University",
+      "types": [
+        "observe",
+        "online"
+      ],
+      "cost": "free",
+      "booking": "book",
+      "about": "York offers online public viewing and in-person Wednesday programs after sunset. Event locations can change.",
+      "plan": "For an on-site visit, check the meeting place on your free ticket. For remote viewing, follow the online public viewing links.",
+      "source": "https://www.yorku.ca/science/observatory/outreach/",
+      "mpc": "H79",
+      "aliases": "GTA AICO"
+    },
+    {
+      "id": "astrotours",
+      "name": "AstroTours",
+      "city": "Toronto",
+      "province": "ON",
+      "lat": 43.66,
+      "lon": -79.4,
+      "operator": "University of Toronto",
+      "types": [
+        "observe",
+        "tour"
+      ],
+      "cost": "free",
+      "booking": "drop",
+      "about": "A regular AstroTour starts with a talk, followed by telescope stations at McLennan Physical Laboratories.",
+      "plan": "Check the main event page for the meeting room. On cloudy nights staff demonstrate telescope operation. Special events can have different arrangements.",
+      "source": "https://www.astro.utoronto.ca/astrotours/singlepage/faq/",
+      "aliases": "U of T GTA"
+    },
+    {
+      "id": "cronyn",
+      "name": "Hume Cronyn Memorial Observatory",
+      "city": "London",
+      "province": "ON",
+      "lat": 43.01,
+      "lon": -81.27,
+      "operator": "Western University",
+      "types": [
+        "observe",
+        "tour"
+      ],
+      "cost": "free",
+      "booking": "drop",
+      "about": "Public nights combine telescope viewing and talks with a look at historic rooms and astronomy demonstrations.",
+      "plan": "Read the schedule for the next public night. The observatory can stay open on cloudy nights for indoor activities, though it may close earlier.",
+      "source": "https://cronyn.uwo.ca/public-nights/"
+    },
+    {
+      "id": "queens",
+      "name": "Queen’s Observatory",
+      "city": "Kingston",
+      "province": "ON",
+      "lat": 44.23,
+      "lon": -76.49,
+      "operator": "Queen’s University",
+      "types": [
+        "observe",
+        "tour"
+      ],
+      "cost": "free",
+      "booking": "check",
+      "about": "Open houses pair an astronomy talk with a tour. Telescopes are available if weather allows.",
+      "plan": "Check the next open house announcement for the starting room before heading to the Ellis Hall dome.",
+      "source": "https://www.queensu.ca/observatory/open-houses",
+      "extra": "https://www.queensu.ca/observatory/"
+    },
+    {
+      "id": "mcgill",
+      "name": "Anna McPherson Observatory",
+      "city": "Montréal",
+      "province": "QC",
+      "lat": 45.5,
+      "lon": -73.58,
+      "operator": "McGill University",
+      "types": [
+        "observe"
+      ],
+      "cost": "check",
+      "booking": "check",
+      "about": "Students host limited-capacity public observing nights at the Rutherford Physics Building. The rooftop dome contains a 14-inch telescope.",
+      "plan": "Check the channels listed on the institute page for registration details about two weeks before an event.",
+      "source": "https://tsi.mcgill.ca/?page=observing",
+      "aliases": "MacPherson"
+    },
+    {
+      "id": "megantic",
+      "name": "Observatoire du Mont-Mégantic",
+      "city": "Mont-Mégantic",
+      "province": "QC",
+      "lat": 45.46,
+      "lon": -71.15,
+      "operator": "ASTROLab",
+      "types": [
+        "tour",
+        "observe"
+      ],
+      "cost": "check",
+      "booking": "check",
+      "about": "Summer daytime tours visit the 1.6 m research telescope. Public viewing through that instrument is limited to a few festival nights.",
+      "plan": "Check the festival program for telescope access. The nearby Observatoire populaire runs a separate visitor program.",
+      "source": "https://www.astrolab.qc.ca/decouvrir-astronomie/observatoire/",
+      "mpc": "301",
+      "extra": "https://www.astrolab.qc.ca/activite/soiree-observatoire-populaire/",
+      "aliases": "Notre-Dame-des-Bois"
+    },
+    {
+      "id": "aster",
+      "name": "Observatoire ASTER",
+      "city": "Saint-Louis-du-Ha! Ha!",
+      "province": "QC",
+      "lat": 47.68,
+      "lon": -68.97,
+      "operator": "ASTER Bas-Saint-Laurent",
+      "types": [
+        "observe",
+        "tour"
+      ],
+      "cost": "check",
+      "booking": "book",
+      "about": "The centre pairs a 400 mm telescope with a planetarium and astronomy exhibition.",
+      "plan": "The operator lists appointment-only access in autumn. Contact the centre for current reservations, weather plans and admission.",
+      "source": "https://www.asterbsl.ca/observatoire-aster-2/"
+    },
+    {
+      "id": "unb",
+      "name": "UNB Observation Nights",
+      "city": "Fredericton",
+      "province": "NB",
+      "lat": 45.95,
+      "lon": -66.64,
+      "operator": "University of New Brunswick",
+      "types": [
+        "observe"
+      ],
+      "cost": "check",
+      "booking": "check",
+      "about": "The physics department announces public telescope nights on its events page and accepts group enquiries.",
+      "plan": "Confirm the observing location directly. The department separately lists its historic William Brydone Jack Observatory tour as closed for renovations.",
+      "source": "https://www.unb.ca/fredericton/science/depts/physics/outreach.html"
+    },
+    {
+      "id": "wonnacott",
+      "name": "Earl L. Wonnacott Observatory",
+      "city": "Charlottetown",
+      "province": "PE",
+      "lat": 46.26,
+      "lon": -63.14,
+      "operator": "University of Prince Edward Island",
+      "types": [
+        "observe"
+      ],
+      "cost": "free",
+      "booking": "check",
+      "about": "Public telescope sessions feature different objects as the season changes. Start times vary.",
+      "plan": "Look for a dated term schedule and recheck the announcement for cloud cancellations on the day.",
+      "source": "https://projects.upei.ca/astronomy/public-viewings/",
+      "extra": "https://projects.upei.ca/astronomy/",
+      "aliases": "PEI UPEI"
+    },
+    {
+      "id": "grenfell",
+      "name": "Grenfell Observatory",
+      "city": "Corner Brook",
+      "province": "NL",
+      "lat": 48.94,
+      "lon": -57.93,
+      "operator": "Memorial University",
+      "types": [
+        "visit"
+      ],
+      "cost": "check",
+      "booking": "check",
+      "about": "This campus observatory hosts visitors, including youth groups, alongside teaching and research.",
+      "plan": "Ask the team which programs are available and whether your visit can include telescope viewing. Confirm the meeting place before travelling.",
+      "source": "https://mun.ca/grenfellcampus/departments--services/for-the-community/observatory/"
+    }
+  ]
+}

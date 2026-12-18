@@ -1,16 +1,32 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "observatoryatlas",
+  "title": "Observatory Atlas",
+  "description": "Find Canadian observatories with public telescope nights, tours or online viewing. Check admission and booking before you go.",
+  "category": "field-kit",
+  "tags": [
+    "Canada",
+    "observatories",
+    "astronomy",
+    "telescopes",
+    "telescope nights",
+    "stargazing",
+    "public tours",
+    "visitor programs",
+    "observing",
+    "Minor Planet Center",
+    "MPC",
+    "online viewing",
+    "night sky",
+    "planetarium",
+    "radio astronomy"
+  ],
+  "icon": "telescope",
+  "url": "/observatoryatlas/",
+  "source": "https://github.com/jsdyer/observatoryatlas",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "reference",
+    "detail": "Visitor details come from observatory operators. Station codes come from the Minor Planet Center."
   }
 }

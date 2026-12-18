@@ -89,6 +89,7 @@ class BuildTests(unittest.TestCase):
             build(self.root)
 
     def test_navigation_on_nested_pages_is_independent_of_counting(self):
+        self.edit(id="example", url="/example/", source="https://github.com/another-owner/example")
         folder = self.root / "web" / "records"
         folder.mkdir()
         for name, markup in {
@@ -112,6 +113,34 @@ class BuildTests(unittest.TestCase):
             self.assertNotIn("tool-metrics.js", text)
         self.assertIn('referrerpolicy="no-referrer"', (out / "index.html").read_text())
         self.assertNotIn("tool-finder.js", (out.parent / "index.html").read_text())
+
+    def test_guide_has_fallback_links_and_safe_embedded_data(self):
+        path = self.root / "web/sites.json"
+        data = json.loads(path.read_text())
+        data["sites"][0]["name"] = "</script><img onerror=bad()>"
+        path.write_text(json.dumps(data))
+        build(self.root)
+        html = (self.root / "dist/index.html").read_text()
+        self.assertNotIn("</script><img", html)
+        self.assertIn("&lt;/script&gt;", html)
+        self.assertIn(data["reviewed"], html)
+        self.assertIn(data["sites"][0]["source"], html)
+        self.assertIn("TravelApplication", html)
+
+    def test_invalid_operator_urls_and_duplicate_ids_stop_the_build(self):
+        path = self.root / "web/sites.json"
+        for key, val in (("source", "javascript:alert()"), ("id", "bad id"), ("lon", 201)):
+            with self.subTest(key=key):
+                data = json.loads((ROOT / "web/sites.json").read_text())
+                data["sites"][0][key] = val
+                path.write_text(json.dumps(data))
+                with self.assertRaises(ValueError):
+                    build(self.root)
+        data = json.loads((ROOT / "web/sites.json").read_text())
+        data["sites"].append(data["sites"][0])
+        path.write_text(json.dumps(data))
+        with self.assertRaises(ValueError):
+            build(self.root)
 
     def test_url_matches_tool_id(self):
         self.edit(url="/different/")

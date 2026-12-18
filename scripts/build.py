@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build a browser tool using Python's standard library; no network required."""
 from html import escape
+from datetime import date
 import json
 from pathlib import Path
 import re
@@ -93,7 +94,40 @@ def render_page(page, tool, asset_prefix):
         page = page.replace(placeholder, markup if on_coolcode else "")
     if re.search(r"\{\{[A-Z_]+\}\}", page):
         raise ValueError("Unresolved template placeholder in web/index.html")
-    return add_search_metadata(page, tool)
+    return add_search_metadata(page, tool, category='TravelApplication')
+
+
+def render_directory(page, web):
+    """Render the operator links even without JavaScript, plus the validated UI data."""
+    data = json.loads((web / "sites.json").read_text(encoding="utf-8"))
+    date.fromisoformat(data["reviewed"])
+    ids = set()
+    provinces = set()
+    items = []
+    for site in data["sites"]:
+        slug = site["id"]
+        if not SLUG.fullmatch(slug) or slug in ids:
+            raise ValueError("Include unique place slugs")
+        ids.add(slug)
+        provinces.add(site["province"])
+        for key in ["name", "city", "province", "operator", "about", "plan", "cost", "booking"]:
+            if not site[key].strip():
+                raise ValueError("Empty field in " + slug)
+        if not site["types"] or not -90 <= site["lat"] <= 90 or not -180 <= site["lon"] <= 180:
+            raise ValueError("Invalid location or program in " + slug)
+        for url in [site["source"], site.get("extra", site["source"])]:
+            parts = urlsplit(url)
+            if parts.scheme != "https" or not parts.hostname or parts.username is not None or "\\" in url or any(c.isspace() for c in url):
+                raise ValueError("Expected a secure operator URL for " + slug)
+        prefix = "Restricted · " if site["booking"] == "none" else ""
+        items.append(f'<li>{prefix}<a href="{escape(site["source"])}">{escape(site["name"])}</a> · '
+                     f'{escape(site["city"])}, {escape(site["province"])} · {escape(site["operator"])}</li>')
+    if data["featured"] not in ids:
+        raise ValueError("Choose a featured place listed in the guide")
+    js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c").replace(">", r"\u003e")
+    directory = "<ul>" + "".join(items) + f'</ul><script type="application/json" id="data">{js}</script>'
+    scope = f'{len(ids)} listings across {len(provinces)} provinces. Guide reviewed {data["reviewed"]}.'
+    return page.replace("[[SCOPE]]", scope).replace("[[DIRECTORY]]", directory)
 
 
 def build(root=ROOT):
@@ -115,7 +149,7 @@ def build(root=ROOT):
         if common and marker not in page:
             raise ValueError("Add the common-use-links marker to the main page")
         page = page.replace(marker, f'<nav aria-label="Common uses">{links}</nav>' if common else "")
-        index.write_text(render_page(page, tool, "./"), encoding="utf-8")
+        index.write_text(render_page(render_directory(page, web), tool, "./"), encoding="utf-8")
         for entry in common:
             directory = stage / entry["slug"]
             if directory.exists():
