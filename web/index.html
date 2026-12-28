@@ -9,7 +9,7 @@
   <title>Find Public Observatories and Telescope Nights in Canada · CoolCode</title>
   <link rel="icon" type="image/svg+xml" href="./mark.svg">
   <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.mjs"></script>
+  <script type="module" src="./app.mjs?v=sky"></script>
   {{VISIT_COUNTER}}
 </head>
 <body data-tool-id="{{TOOL_ID}}">
@@ -61,6 +61,7 @@
           </div>
           <h2 id="site-name" aria-live="polite"></h2>
           <div id="labels"></div>
+          <a id="sky" referrerpolicy="no-referrer" hidden>Tonight’s sky in Nightfinder →</a>
           <p id="about"></p>
           <p id="plan"></p>
           <div class="actions">
@@ -82,7 +83,7 @@
     <aside>
       <h2>Plan your night</h2>
       <p>Check the operator’s listing for your date, reservation, physical access and weather update. A venue can offer public programs without being open tonight. “Free” applies to the featured program. Parking and other activities may cost extra.</p>
-      <div class="more"><a href="https://coolcode.ca/nightfinder/">Plan a dark window →</a><a href="https://coolcode.ca/skyarchive/">Explore space images →</a><a href="https://coolcode.ca/explainthelight/">Identify a light →</a></div>
+      <div class="more"><a href="https://coolcode.ca/nightfinder/">Plan for another location →</a><a href="https://coolcode.ca/skyarchive/">Explore space images →</a><a href="https://coolcode.ca/explainthelight/">Identify a light →</a></div>
     </aside>
     <details id="sources">
       <summary>Sources, coverage &amp; privacy</summary>

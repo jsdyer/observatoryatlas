@@ -1,5 +1,5 @@
 import {available, programs, provinces, bookings, costs, distance, origin, position,
-  isPublic, matches, nearbyPins} from './model.mjs';
+  isPublic, matches, nearbyPins, nightfinderLink} from './model.mjs?v=sky';
 
 const $ = id => document.getElementById(id);
 const value = key => $(key).value;
@@ -39,6 +39,10 @@ function updateDetail() {
   $('place').textContent = city(selected).toUpperCase() + (start ? ' · ' + km(selected) : '');
   $('mpc').hidden = !selected.mpc;
   $('mpc').textContent = selected.mpc ? 'MPC ' + selected.mpc + ' ↗' : '';
+  const sky = nightfinderLink(selected);
+  $('sky').hidden = !sky;
+  if (sky) $('sky').href = sky;
+  else $('sky').removeAttribute('href');
   $('about').textContent = selected.about;
   $('plan').textContent = selected.plan;
   $('labels').replaceChildren(...[costs[selected.cost], bookings[selected.booking],
@@ -108,6 +112,10 @@ function openLink() {
     $('filters').reset();
     if (!isPublic(site)) $('program').value = '';
     render(id);
+    // A fragment names a data record, not a static element. Bring its card
+    // into view even when the shared toolbar loads after the directory.
+    $('detail').focus({preventScroll:true});
+    $('right').scrollIntoView({block:'start'});
   }
 }
 $('filters').addEventListener('submit', e=>e.preventDefault());

@@ -6,6 +6,7 @@ Compare telescope nights, tours and online programs across Canada. Use the progr
 
 <!-- coolcode:guide -->
 Search for Burnaby and choose Online viewing. SFU’s Trottier Observatory holds its last Friday session online only. For Halifax, Burke-Gaffney’s free weekend open houses require an online reservation and the selected night depends on the weather.
+Open Tonight’s sky in Nightfinder on a public card to compare the Moon and darkness at that site. Return to the card to check the operator’s schedule.
 <!-- /coolcode:guide -->
 
 ## What the guide covers
@@ -15,6 +16,12 @@ The December 18, 2026 review includes 20 public entries across ten provinces, pl
 The directory is a hand-reviewed reference. It cannot confirm tonight’s opening, available seats, physical accessibility or sky conditions. Always use the dated operator announcement before leaving. For example, [Saint Mary’s](https://observatory.smu.ca/bgo-visit/public-open-houses) explains its stairs and weekend weather policy and [SFU](https://www.sfu.ca/science/community/trottier-observatory---courtyard/starry-nights.html) explains Starry Nights. The [directory](https://coolcode.ca/observatoryatlas/#sources) includes a static operator link for every listing even with scripting disabled. Site names, visitor notes, review date and links are in [web/sites.json](web/sites.json).
 
 Station identifiers are selected name and place matches in the [Minor Planet Center Observatory Codes API](https://docs.minorplanetcenter.net/mpc-ops-docs/apis/obscodes/). A registered station does not imply a visitor program. No code is assigned where the name or facility is uncertain. The location points are approximate town or campus locations. A private research location is represented by the nearby town only. For directions always use the operator’s instructions.
+
+## Plan the sky at a public site
+
+Choose [Trottier Observatory](https://coolcode.ca/observatoryatlas/#site-trottier) and follow [Tonight’s sky in Nightfinder](https://coolcode.ca/nightfinder/?observatory=trottier#sky-summary). Nightfinder calculates the local night at the same approximate location. Change the date to match an announced session and check the Moon, planets and visibility windows. **Programs and access in Observatory Atlas** returns to that card. Always confirm access with the operator, especially for online programs and daytime tours.
+
+Only the public program ID crosses between tools. Distance origins, filters and searches stay here. Research and members-only entries have no site link. Both tools keep their own anonymous counters.
 
 ## Map and privacy
 
@@ -26,8 +33,9 @@ For example, use **Sort by distance** and enter 44.65, −63.57 for downtown Hal
 
 1. Edit `web/sites.json`. Change `featured` to any public listing ID to change the first place. To add a program, copy a similar record, assign a unique lowercase hyphenated `id` and replace the identity, operator, province code, city, approximate coordinates and notes. Use the operator’s HTTPS visitor page for `source`. Optional `extra` links to a second official page, `aliases` adds search terms, and `mpc` is a three-character string.
 2. Describe the program in `types` using `observe`, `tour`, `online` or `visit`. For a public listing set `booking` to `book`, `drop` or `check`, and `cost` to `free`, `paid`, `donation` or `check`. Use `research` or `members` with both booking and cost set to `none` for restricted listings. Keep uncertain visitor programs separate from confirmed telescope sessions. Avoid storing private coordinates. Confirm additional vocabulary in `web/model.mjs` and ensure new points fit the map. Counts and filter choices follow the records.
-3. To refresh, review every operator’s current access terms, special events and closures. Check each identifier against the MPC’s JSON response for the corresponding code. Update the notes, related examples or tests, and the top-level `reviewed` date only after that editorial check. Ordinary builds make no data requests and preserve this date. Past versions remain available through Git history. There are no API keys, hosted lookups, scheduled collectors or freshness probes.
-4. Run the checks below and preview the result. Commit the new inputs alongside any code and documentation changes. Push to `main` for the existing **Browser tool · Check and publish** workflow. Confirm the actual [live result](https://coolcode.ca/observatoryatlas/), then reconcile the catalogue, guide, unscheduled-source review, repository audit, visitor Worker registry and sitemap following the [CoolCode tool lifecycle](https://github.com/jsdyer/jsdyer.github.io/blob/main/docs/tool-lifecycle.md). The project is a curated reference and has no scheduled workflows to guard.
+3. For a public Nightfinder link, add a verified IANA `zone` to the listing. Keep existing IDs stable. The current zones follow local communities in Nightfinder’s bundled Canadian gazetteer. From a sibling Nightfinder checkout, run `node scripts/sync-observatories.mjs ../observatoryatlas/web/sites.json`. Review the public snapshot and test both directions. Publish new Nightfinder IDs before linking to them from Atlas. Omit the zone to leave a new card unlinked until it is ready.
+4. To refresh, review every operator’s current access terms, special events and closures. Check each identifier against the MPC’s JSON response for the corresponding code. Update the notes, related examples or tests, and the top-level `reviewed` date only after that editorial check. Ordinary builds make no data requests and preserve this date. Past versions remain available through Git history. There are no API keys, hosted lookups, scheduled collectors or freshness probes.
+5. Run the checks below and preview the result. Commit the new inputs alongside any code and documentation changes. Push to `main` for the existing **Browser tool · Check and publish** workflow. Confirm the actual [live result](https://coolcode.ca/observatoryatlas/), then reconcile the catalogue, guide, unscheduled-source review, repository audit, visitor Worker registry and sitemap following the [CoolCode tool lifecycle](https://github.com/jsdyer/jsdyer.github.io/blob/main/docs/tool-lifecycle.md). The project is a curated reference and has no scheduled workflows to guard.
 
 ## Checks
 

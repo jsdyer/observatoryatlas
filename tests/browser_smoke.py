@@ -67,6 +67,8 @@ def main():
                     assert get("#site-name").inner_text() == "Trottier Observatory"
                     assert "<1 km" in get("#place").text_content()
                     assert "49.28" not in page.url
+                    assert get("#sky").get_attribute("href") == "https://coolcode.ca/nightfinder/?observatory=trottier#sky-summary"
+                    assert get("#sky").get_attribute("referrerpolicy") == "no-referrer"
                     get("#map [data-id=trottier]").click()
                     assert get("#group button").count() >= 2
                     get("#group button").filter(has_text="Southam").click()
@@ -82,6 +84,8 @@ def main():
                     assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
                 page.goto(home+"#site-anarchist")
                 assert "Private research" in get("#labels").inner_text()
+                assert get("#sky").is_hidden() and get("#sky").get_attribute("href") is None
+                assert get("#detail").evaluate("el => el === document.activeElement")
                 assert "All listings" in get("#program option:checked").inner_text()
                 page.emulate_media(media="print")
                 assert get("#operator").is_visible() and not get("#places").is_visible()

@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {available, programs, provinces, bookings, costs, isPublic, matches,
-        distance, origin, position, nearbyPins} from '../web/model.mjs';
+        distance, origin, position, nearbyPins, nightfinderLink} from '../web/model.mjs';
 
 const {sites,featured} = JSON.parse(readFileSync(new URL('../web/sites.json', import.meta.url)));
 const one = id => sites.find(site => site.id === id);
@@ -66,4 +66,20 @@ test('the projection matches the basemap and nearby points stay selectable',()=>
   const cluster=nearbyPins(sites,x*560,y*290,560,290);
   assert.ok(cluster.includes(one('southam')) && cluster.includes(one('trottier')));
   assert.ok(!cluster.includes(one('burke-gaffney')));
+});
+
+test('Nightfinder gets only a reviewed public ID, never private or restricted data', () => {
+  for (const site of sites) {
+    const link = nightfinderLink(site);
+    if (!isPublic(site) || !site.zone) {
+      assert.equal(link, null);
+      continue;
+    }
+    assert.doesNotThrow(() => new Intl.DateTimeFormat('en-CA', {timeZone:site.zone}));
+    assert.equal(link, 'https://coolcode.ca/nightfinder/?observatory=' + site.id + '#sky-summary');
+  }
+  const extra = {...one(featured), id:'new-program'};
+  assert.equal(nightfinderLink(extra), 'https://coolcode.ca/nightfinder/?observatory=new-program#sky-summary');
+  assert.equal(nightfinderLink({...extra, zone:null}), null);
+  assert.equal(nightfinderLink({...extra, booking:'none'}), null);
 });

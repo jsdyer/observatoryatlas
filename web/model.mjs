@@ -17,6 +17,13 @@ export const bookings = {
 };
 export const isPublic = site => site.booking !== 'none';
 
+// Only send the reviewed public program ID. A missing zone means the site
+// isn't yet part of Nightfinder's offline directory.
+export function nightfinderLink(site) {
+  if (!isPublic(site) || !site.zone) return null;
+  return 'https://coolcode.ca/nightfinder/?observatory=' + encodeURIComponent(site.id) + '#sky-summary';
+}
+
 export function normalize(str) {
   return str.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '')
     .replace(/['’]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();

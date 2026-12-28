@@ -4,6 +4,7 @@
   "sites": [
     {
       "id": "burke-gaffney",
+      "zone": "America/Halifax",
       "name": "Burke-Gaffney Observatory",
       "city": "Halifax",
       "province": "NS",
@@ -24,6 +25,7 @@
     },
     {
       "id": "trottier",
+      "zone": "America/Vancouver",
       "name": "Trottier Observatory",
       "city": "Burnaby",
       "province": "BC",
@@ -43,6 +45,7 @@
     },
     {
       "id": "dunlap",
+      "zone": "America/Toronto",
       "name": "David Dunlap Observatory",
       "city": "Richmond Hill",
       "province": "ON",
@@ -63,6 +66,7 @@
     },
     {
       "id": "southam",
+      "zone": "America/Vancouver",
       "name": "Gordon MacMillan Southam Observatory",
       "city": "Vancouver",
       "province": "BC",
@@ -81,6 +85,7 @@
     },
     {
       "id": "dominion",
+      "zone": "America/Vancouver",
       "name": "Dominion Astrophysical Observatory",
       "city": "Saanich",
       "province": "BC",
@@ -99,6 +104,7 @@
     },
     {
       "id": "radio",
+      "zone": "America/Vancouver",
       "name": "Dominion Radio Astrophysical Observatory",
       "city": "Kaleden",
       "province": "BC",
@@ -134,6 +140,7 @@
     },
     {
       "id": "rothney",
+      "zone": "America/Edmonton",
       "name": "Rothney Astrophysical Observatory",
       "city": "Priddis",
       "province": "AB",
@@ -154,6 +161,7 @@
     },
     {
       "id": "alberta",
+      "zone": "America/Edmonton",
       "name": "Department of Physics Astronomical Observatory",
       "city": "Edmonton",
       "province": "AB",
@@ -171,6 +179,7 @@
     },
     {
       "id": "saskatchewan",
+      "zone": "America/Regina",
       "name": "University of Saskatchewan Observatory",
       "city": "Saskatoon",
       "province": "SK",
@@ -207,6 +216,7 @@
     },
     {
       "id": "dome-home",
+      "zone": "America/Winnipeg",
       "name": "Dome@Home",
       "city": "Winnipeg",
       "province": "MB",
@@ -224,6 +234,7 @@
     },
     {
       "id": "carswell",
+      "zone": "America/Toronto",
       "name": "Allan I. Carswell Observatory",
       "city": "Toronto",
       "province": "ON",
@@ -244,6 +255,7 @@
     },
     {
       "id": "astrotours",
+      "zone": "America/Toronto",
       "name": "AstroTours",
       "city": "Toronto",
       "province": "ON",
@@ -263,6 +275,7 @@
     },
     {
       "id": "cronyn",
+      "zone": "America/Toronto",
       "name": "Hume Cronyn Memorial Observatory",
       "city": "London",
       "province": "ON",
@@ -281,6 +294,7 @@
     },
     {
       "id": "queens",
+      "zone": "America/Toronto",
       "name": "Queen’s Observatory",
       "city": "Kingston",
       "province": "ON",
@@ -300,6 +314,7 @@
     },
     {
       "id": "mcgill",
+      "zone": "America/Toronto",
       "name": "Anna McPherson Observatory",
       "city": "Montréal",
       "province": "QC",
@@ -318,6 +333,7 @@
     },
     {
       "id": "megantic",
+      "zone": "America/Toronto",
       "name": "Observatoire du Mont-Mégantic",
       "city": "Mont-Mégantic",
       "province": "QC",
@@ -339,6 +355,7 @@
     },
     {
       "id": "aster",
+      "zone": "America/Toronto",
       "name": "Observatoire ASTER",
       "city": "Saint-Louis-du-Ha! Ha!",
       "province": "QC",
@@ -357,6 +374,7 @@
     },
     {
       "id": "unb",
+      "zone": "America/Moncton",
       "name": "UNB Observation Nights",
       "city": "Fredericton",
       "province": "NB",
@@ -374,6 +392,7 @@
     },
     {
       "id": "wonnacott",
+      "zone": "America/Halifax",
       "name": "Earl L. Wonnacott Observatory",
       "city": "Charlottetown",
       "province": "PE",
@@ -393,6 +412,7 @@
     },
     {
       "id": "grenfell",
+      "zone": "America/St_Johns",
       "name": "Grenfell Observatory",
       "city": "Corner Brook",
       "province": "NL",
